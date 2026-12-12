@@ -1,7 +1,7 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Портфолио Евгения Александрова. Шнековая подача сахара, эжектор и предварительное смачивание водой для сиропа 65 °Bx при 30 °C. Конструирование промышленного оборудования."><meta name="theme-color" content="#101214"><title>Инженер-расчётчик CFD / DEM · Евгений Александров</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="charts.css"><script defer src="app.js"></script><link rel="stylesheet" href="projects.css?v=2"><script defer src="projects.js?v=2"></script></head><body>
-<a class="skip" href="#main">К содержанию</a><header><a class="brand" href="index.html"><b>ЕА</b> Евгений Александров</a><nav id="nav" aria-label="Основное меню"><a href="index.html#research">Расчёты</a><a href="index.html#test">Испытания</a><a href="syrup.html">Растворение</a><a href="#experience">Опыт</a><a href="#work" data-featured-link>Конструкции</a></nav><a href="#contact">Связаться ↗</a><button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню">☰</button></header>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Портфолио Евгения Александрова. Шнековая подача сахара, эжектор и предварительное смачивание водой для сиропа 65 °Bx при 30 °C. Конструирование промышленного оборудования."><meta name="theme-color" content="#101214"><title>Инженер-расчётчик CFD / DEM · Евгений Александров</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="charts.css"><script defer src="app.js"></script><link rel="stylesheet" href="projects.css?v=green12"><script defer src="projects.js?v=green12"></script></head><body>
+<a class="skip" href="#main">К содержанию</a><header><a class="brand" href="index.html"><b>ЕА</b> Евгений Александров</a><nav id="nav" aria-label="Основное меню"><a href="index.html#research">Расчёты</a><a href="index.html#test">Испытания</a><a href="syrup.html">Растворение</a><a href="#experience">Опыт</a><a href="#work">Конструкции</a></nav><a href="#contact">Связаться ↗</a><button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню">☰</button></header>
 <main id="main"><section class="hero"><div><div class="person"><img src="a/portrait.webp" alt="Евгений Александров"><div>Евгений Александров</div></div><h1>Инженер-расчётчик<br><em>CFD / DEM</em></h1><p>Четыре года в машиностроении. Проектирую промышленное оборудование. В расчётном портфолио исследую подачу сахара шнеком, перенос кристаллов в эжекторе и предварительное смачивание водой для сиропа 65&nbsp;°Bx при 30&nbsp;°C. Модели шнека и эжектора выполнены в Ansys Rocky и Fluent.</p><div class="links"><a class="primary" href="syrup.html">Растворение при 30 °C →</a><a href="#research">Все расчёты ↓</a><a href="syrup.pdf">Отчёт · PDF ↗</a></div>
-<div class="quick-links"><a href="#experience">Опыт работы ↓</a><a href="#work" data-featured-link>4 избранных проекта ↓</a></div></div>
+<div class="quick-links"><a href="#experience">Опыт работы ↓</a><a href="#work">Инженерные проекты ↓</a></div></div>
 <figure class="live"><div class="cap"><small>Fluent → Rocky · 20 °C · Ø8 мм</small><div class="playback"><button id="play">Пуск ▷</button><button class="full" aria-label="Раскрыть видео на весь экран">⛶</button></div></div><div class="screen"><video id="hero" muted loop playsinline poster="a/hero2.jpg" src="a/hero2.mp4" aria-label="Сравнение двух зон подачи при одном диаметре сопла"></video></div><div class="legend"><span>Сверху · 8–10 мм</span><span>Снизу · 8–16 мм</span><span>Замедлено в 20 раз</span></div><figcaption>Пунктир отмечает контрольное сечение. За 200 мс от ввода его прошли 336 из 336 частиц сверху и 290 из 336 снизу. Цвет показывает осевую скорость сиропа. Маркеры увеличены. Модель описывает перенос уже погружённых частиц. Смачивание и растворение в ней не учитывались.</figcaption><a href="transport.html">Сравнить зоны ввода →</a></figure></section>
 <section id="science"><small>01 / Массообмен · 65 °Bx · 30 °C</small><h2>Когда помогает предварительное смачивание?</h2><p class="lead">В модели сравниваются две схемы подачи при одинаковом количестве воды. В базовом примере предварительный контакт сокращает время растворения 95% сахара на 6,9%. Если слипание закрывает 10% поверхности кристаллов, время увеличивается на 3,4%.</p><p>После растворения 95% из порции 65 г остаётся 3,25 г кристаллов. Для оценки полного растворения на стенде нужно измерить остаток и указать предел обнаружения.</p><div class="links"><a class="primary" href="syrup.html">Сравнить режимы →</a><a href="syrup.pdf">Отчёт · PDF ↗</a><a href="science.html">Свойства сиропа →</a></div></section>
 <section id="research"><small>02 / Шнек и эжектор</small><h2>Как подать сахар в поток сиропа</h2><p class="lead">Три расчёта отвечают на разные вопросы. Для шнека сравниваю скорость выдачи и долю сахара, попавшую в приёмник. Для эжектора — подсос сиропа при разных соплах. Для выбора места ввода — время прохода и распределение кристаллов по сечению.</p>
@@ -21,89 +21,148 @@
 <li><span class="period">Июль — октябрь 2026</span><h3>БЭТЗ</h3><p>Проектировал каркасы и ошиновку устройств «Вилия» на ток до 6&nbsp;300&nbsp;А.</p></li>
 <li><span class="period">Август 2024 — июль 2026</span><h3>Веза</h3><p>Проектировал <a href="#krosh">промышленные вентиляторы</a> и оснастку для их производства. Сопровождал сборку в цехе.</p></li>
 <li><span class="period">Апрель — июль 2024</span><h3>ГазЭнергоКомплект</h3><p>Разработал <a href="#odorizer">шкаф одоризации</a> и <a href="#rack">стеллаж для газовых баллонов</a>. Выпустил рабочие чертежи.</p></li>
-<li><span class="period">Декабрь 2022 — декабрь 2023</span><h3>МВОКУ</h3><p>Разработал и внедрил в учебный процесс четыре демонстрационных устройства. Рационализаторские предложения №&nbsp;731 в феврале 2023 года и №&nbsp;767, 771 и 785 в июне того же года.</p></li>
+<li><span class="period">Декабрь 2022 — декабрь 2023</span><h3>МВОКУ</h3><p>Разработал и внедрил в учебный процесс <a href="#training">четыре демонстрационных устройства</a>. Рационализаторские предложения №&nbsp;731 в феврале 2023 года и №&nbsp;767, 771 и 785 в июне того же года.</p></li>
 </ol>
 <div class="two competencies"><div><h3>Проектирование</h3><p>Магистр по направлению газотурбинных и паротурбинных установок. Работаю в КОМПАС-3D, T-FLEX CAD, SolidWorks и AutoCAD. Оформляю чертежи по ЕСКД.</p></div><div><h3>Автоматизация</h3><p>Для подготовки конструкторской документации и автоматизации повторяющихся операций применяю ChatGPT и OpenAI Codex.</p></div></div>
 </section>
-<section id="work"><small>06 / Промышленные проекты</small><h2>От конструкции до выпуска чертежей</h2>
+<section id="work"><small>06 / Конструирование и производство</small><h2>Инженерные проекты</h2>
 <div class="project-filters" role="group" aria-label="Фильтр проектов" hidden>
-<button type="button" data-filter="featured" aria-pressed="true">Избранные <span>4</span></button>
-<button type="button" data-filter="all" aria-pressed="false">Все <span>11</span></button>
+<button type="button" data-filter="all" aria-pressed="true">Все <span>12</span></button>
 <button type="button" data-filter="fans" aria-pressed="false">Вентиляция <span>3</span></button>
 <button type="button" data-filter="plant" aria-pressed="false">Производство <span>5</span></button>
 <button type="button" data-filter="steel" aria-pressed="false">Металлоконструкции <span>2</span></button>
 <button type="button" data-filter="power" aria-pressed="false">Электротехника <span>1</span></button>
+<button type="button" data-filter="education" aria-pressed="false">Учебные стенды <span>1</span></button>
 </div><div class="project-list" id="project-list">
 <article id="switchboards" class="project" tabindex="-1" data-group="power">
 <div class="album" data-size="1">
 <a class="zoom shot s0" href="a/detail-large.webp"><img loading="lazy" decoding="async" src="a/detail-large.webp" alt="Медные шины распределительного щита. Визуализация в Blender"></a>
 </div>
-<div class="summary"><div class="project-meta"><small>КБ ТЕХНАБ / МБА-альянс</small><span>С октября 2026</span></div><h3>Распределительные щиты, шкафы АВР и ВРУ</h3><p>Разрабатываю компоновку, ошиновку и конструкторскую документацию для НКУ 0,4 кВ, в том числе по заказам для АЭС. На иллюстрации показана ошиновка распределительного щита в Blender.</p></div></article>
-<article id="krosh" class="project" tabindex="-1" data-featured data-group="fans">
-<div class="album" data-size="3">
-<a class="zoom shot s573" href="krosh-section.jpg"><img loading="lazy" decoding="async" src="krosh-section.jpg" alt="КРОШ в разрезе. Полимерное рабочее колесо ImprEVO"></a>
-<a class="zoom shot s569" href="krosh-model.jpg"><img loading="lazy" decoding="async" src="krosh-model.jpg" alt="Параметрическая модель вентилятора КРОШ в T-FLEX CAD"></a>
-<a class="zoom shot s577" href="krosh-variants.jpg"><img loading="lazy" decoding="async" src="krosh-variants.jpg" alt="Выбор типоразмера вентилятора в редакторе переменных T-FLEX CAD"></a>
-</div>
-<div class="summary"><div class="project-meta"><small>Веза · T-FLEX CAD</small><span>2024–2026</span></div><h3>Новые исполнения вентилятора КРОШ</h3><p>Добавил в параметрическую модель новые типоразмеры двигателей и разработал вариант с полимерным рабочим колесом ImprEVO. При выборе исполнения модель перестраивает геометрию, спецификацию и DXF-развёртки.</p></div></article>
-<article id="hyb8" class="project" tabindex="-1" data-featured data-group="plant">
-<div class="album" data-size="4">
-<a class="zoom shot s411" href="hyb8-sample.jpg"><img loading="lazy" decoding="async" src="hyb8-sample.jpg" alt="Плита HYB.8 со станка Nodi. Образец для обмера"></a>
-<a class="zoom shot s415" href="hyb8-model.jpg"><img loading="lazy" decoding="async" src="hyb8-model.jpg" alt="Модель в T-FLEX CAD. Внутренние каналы плиты HYB.8"></a>
-<a class="zoom shot s421" href="hyb8-drawing.jpg"><img loading="lazy" decoding="async" src="hyb8-drawing.jpg" alt="Плита HYB.8. Рабочий чертёж, лист 1 из 2. Основные виды"></a>
-<a class="zoom shot s425" href="hyb8-sections.jpg"><img loading="lazy" decoding="async" src="hyb8-sections.jpg" alt="Плита HYB.8. Рабочий чертёж, лист 2 из 2. Сечения каналов"></a>
-</div>
-<div class="summary"><div class="project-meta"><small>Nodi · Обратное проектирование</small><span>Карачев</span></div><h3>Гидрораспределительная плита HYB.8</h3><p>Восстановил чертёж плиты станка Nodi по образцу. Снял размеры штангенциркулем, сверился с документацией станка и построил модель в T-FLEX CAD. Выпустил рабочий чертёж на двух листах с сечениями каналов.</p></div></article>
-<article id="kros" class="project" tabindex="-1" data-featured data-group="fans">
-<div class="album" data-size="2">
-<a class="zoom shot s645" href="kros-base.jpg"><img loading="lazy" decoding="async" src="kros-base.jpg" alt="КРОС до и после изменения основания"></a>
-<a class="zoom shot s641" href="a/hh_fan.jpg"><img loading="lazy" decoding="async" src="a/hh_fan.jpg" alt="УКРОС до и после изменения основания"></a>
-</div>
-<div class="summary"><div class="project-meta"><small>Веза · Унификация деталей</small><span>2024–2026</span></div><h3>Основания вентиляторов КРОС и УКРОС</h3><p>Убрал приварные виброизоляторы и опоры, чтобы сократить число сварочных операций. Унифицировал основания для обычных исполнений и вентиляторов дымоудаления. <a href="#springs">Расчёт пружин УКРОС ↑</a></p></div></article>
-<article id="motor" class="project" tabindex="-1" data-featured data-group="plant">
-<div class="album" data-size="4">
-<a class="zoom shot s540" href="motor-after.jpg"><img loading="lazy" decoding="async" src="motor-after.jpg" alt="После доработки. Установка панели над двигателем"></a>
-<a class="zoom shot s532" href="panel-before.jpg"><img loading="lazy" decoding="async" src="panel-before.jpg" alt="До доработки. Зонт не стыкуется с корпусом"></a>
-<a class="zoom shot s533" href="motor-before.jpg"><img loading="lazy" decoding="async" src="motor-before.jpg" alt="До доработки. В корпусе недостаточно места для двигателя"></a>
-<a class="zoom shot s539" href="panel-after.jpg"><img loading="lazy" decoding="async" src="panel-after.jpg" alt="После доработки. Вентилятор с новой панелью в сборе"></a>
-</div>
-<div class="summary"><div class="project-meta"><small>Веза · Сопровождение сборки</small><span>2024–2026</span></div><h3>Корпус под нестандартный двигатель</h3><p>Чтобы установить нестандартный электродвигатель, увеличил нижний участок панели корпуса. Линии гиба сохранил, и в цехе собрали вентилятор без переделки оснастки.</p></div></article>
+<div class="summary"><div class="project-meta"><small>КБ ТЕХНАБ / МБА-альянс</small><span>С октября 2026</span></div><h3>Распределительные щиты, шкафы АВР и ВРУ</h3><p>Разрабатываю компоновку, ошиновку и конструкторскую документацию для НКУ 0,4 кВ, в том числе по заказам для АЭС. На иллюстрации показана ошиновка распределительного щита в Blender.</p><p class="project-result">Выпускаю комплекты КД по ЕСКД. Повторяющиеся операции в КОМПАС-3D автоматизирую с помощью Python и ИИ-агентов.</p><div class="project-tags">КОМПАС-3D · ЕСКД · Python · Blender</div></div></article>
 <article id="krov" class="project" tabindex="-1" data-group="fans">
 <div class="album" data-size="3">
-<a class="zoom shot s381" href="krov60-section.jpg"><img loading="lazy" decoding="async" src="krov60-section.jpg" alt="КРОВ60-035 в разрезе. Компоновка привода и монтажного стакана"></a>
-<a class="zoom shot s373" href="krov61.jpg"><img loading="lazy" decoding="async" src="krov61.jpg" alt="КРОВ61-045-Т80-ВК1 на монтажном стакане СТАМ 211-45-К1"></a>
-<a class="zoom shot s377" href="krov60.jpg"><img loading="lazy" decoding="async" src="krov60.jpg" alt="КРОВ60-035-Т80-К1 на монтажном стакане СТАМ 202-35-К1"></a>
+<a class="zoom shot s373" href="krov61.jpg"><img loading="lazy" decoding="async" src="krov61.jpg" alt="КРОВ61-045-Т80-ВК1 · СТАМ 211-45-К1"></a>
+<a class="zoom shot s377" href="krov60.jpg"><img loading="lazy" decoding="async" src="krov60.jpg" alt="КРОВ60-035-Т80-К1 · СТАМ 202-35-К1"></a>
+<a class="zoom shot s381" href="krov60-section.jpg"><img loading="lazy" decoding="async" src="krov60-section.jpg" alt="КРОВ60-035 для АЭС «Эль-Дабаа». Сечение модели · компоновка вентагрегата"></a>
 </div>
-<div class="summary"><div class="project-meta"><small>Веза · КОМПАС-3D</small><span>2024–2026</span></div><h3>Крышные вентиляторы для АЭС «Эль-Дабаа»</h3><p>Для энергоблоков АЭС в Египте подготовил две сборки вентиляторов КРОВ с монтажными стаканами СТАМ. По 3D-моделям выпустил чертежи и спецификации для обоих типоразмеров.</p></div></article>
-<article id="laser" class="project" tabindex="-1" data-group="plant">
-<div class="album" data-size="2">
-<a class="zoom shot s609" href="unimach.jpg"><img loading="lazy" decoding="async" src="unimach.jpg" alt="Лазерный труборез Unimach LTS6000 и фрезерный станок"></a>
-<a class="zoom shot s613" href="laser-time.jpg"><img loading="lazy" decoding="async" src="laser-time.jpg" alt="Машинное время для детали ТЕКИ. Мехобработка 6,87 мин, лазерная резка 1,04 мин"></a>
+<div class="summary"><div class="project-meta"><small>Веза · АЭС «Эль-Дабаа», Египет</small><span>Экспортный проект</span></div>
+<h3>КД крышных вентиляторов с монтажными стаканами для АЭС</h3>
+<p>Разработка конструкторской документации для крышных вентагрегатов в составе монтажных стаканов СТАМ для энергоблоков АЭС «Эль-Дабаа». Два типоразмера: КРОВ60-035-Т80-К1 со стаканом СТАМ 202-35-К1 и КРОВ61-045-Т80-ВК1 со стаканом СТАМ 211-45-К1. Трёхмерные модели сборок в КОМПАС-3D: рама, воздуховод, клапан, монтажный стакан, кожух — основа для выпуска чертежей и спецификаций.</p>
+<p class="project-result">Изделия для энергоблоков АЭС «Эль-Дабаа» (проект «Росатома» в Египте)</p>
+<div class="project-tags">КОМПАС-3D · Атомная отрасль · Вентиляционное оборудование · Экспорт · Сборочные 3D-модели</div></div></article>
+<article id="hyb8" class="project" tabindex="-1" data-group="plant">
+<div class="album" data-size="4">
+<a class="zoom shot s411" href="hyb8-sample.jpg"><img loading="lazy" decoding="async" src="hyb8-sample.jpg" alt="Образец детали — обмер штангенциркулем"></a>
+<a class="zoom shot s415" href="hyb8-model.jpg"><img loading="lazy" decoding="async" src="hyb8-model.jpg" alt="3D-модель · T-FLEX CAD"></a>
+<a class="zoom shot s421" href="hyb8-drawing.jpg"><img loading="lazy" decoding="async" src="hyb8-drawing.jpg" alt="Рабочий чертёж · лист 1 (общий вид)"></a>
+<a class="zoom shot s425" href="hyb8-sections.jpg"><img loading="lazy" decoding="async" src="hyb8-sections.jpg" alt="Рабочий чертёж · лист 2 (сечения)"></a>
 </div>
-<div class="summary"><div class="project-meta"><small>Веза · Карачев</small><span>2024–2026</span></div><h3>Лазерная резка профилей</h3><p>Участвовал в запуске трубореза Unimach LTS6000. Адаптировал конструкции и готовил модели, чертежи и DXF для резки труб, уголков и швеллеров. Для детали ТЕКИ 07.1305.24.00.003 машинное время сократилось <b>в 6,6 раза</b>.<span class="machine">Мехобработка · 6,87 мин<i></i>Лазерная резка · 1,04 мин<i></i></span></p></div></article>
+<div class="summary"><div class="project-meta"><small>Станок Nodi · Карачев</small><span>Обратный инжиниринг</span></div>
+<h3>Восстановление КД гидрораспределительной плиты HYB.8</h3>
+<p>Восстановление конструкторской документации по физическому образцу при отсутствии исходных чертежей: обмер штангенциркулем, построение 3D-модели в T-FLEX CAD и выпуск рабочего чертежа. В качестве руководства использовалась документация от производителя станка.</p>
+<p class="project-result">Выпущен рабочий чертёж по образцу — деталь пригодна к изготовлению</p>
+<div class="project-tags">Reverse Engineering · T-FLEX CAD · Гидравлика · ЕСКД / ГОСТ</div></div></article>
+<article id="docs" class="project" tabindex="-1" data-group="plant">
+<div class="album" data-size="6">
+<a class="zoom shot s453" href="docs-forming.jpg"><img loading="lazy" decoding="async" src="docs-forming.jpg" alt="Комплекты КД на участке гибки"></a>
+<a class="zoom shot s457" href="docs-assembly.jpg"><img loading="lazy" decoding="async" src="docs-assembly.jpg" alt="Комплекты КД на участке сборки"></a>
+<a class="zoom shot s463" href="register-cover.jpg"><img loading="lazy" decoding="async" src="register-cover.jpg" alt="Книга учёта КД"></a>
+<a class="zoom shot s467" href="register-preview.webp"><img loading="lazy" decoding="async" src="register-preview.webp" alt="Разворот книги учёта КД · уменьшенная копия"></a>
+<a class="zoom shot s471" href="changes-cover.jpg"><img loading="lazy" decoding="async" src="changes-cover.jpg" alt="Журнал извещений"></a>
+<a class="zoom shot s475" href="changes-preview.webp"><img loading="lazy" decoding="async" src="changes-preview.webp" alt="Разворот журнала извещений · уменьшенная копия"></a>
+</div>
+<div class="summary"><div class="project-meta"><small>ООО «ВЕЗА» · филиал Карачев</small><span>2026</span></div>
+<h3>Актуализация и учёт конструкторской документации филиала</h3>
+<p>Полная актуализация комплектов КД филиала: ведение и обновление списков по семействам изделий (КРОВ, КРОС, УКРОС, осевые вентиляторы, люки, дымозоры, монтажные стаканы), замена устаревших комплектов на актуальные. Взаимодействие с архивом головного филиала в Брянске, получение и сверка КД от других филиалов «ВЕЗА» и сторонних поставщиков по кооперации. Ведение двух журналов — регистрации извещений об изменениях и учёта вновь выданной КД, проведение извещений (по изделиям и ТУ) через систему T-FLEX DOCs, ведение сводных таблиц в Excel.</p>
+<p class="project-result">Актуализирована вся КД филиала в Карачеве — комплекты заменены на действующие</p>
+<div class="project-tags">Учёт КД · ЕСКД / извещения · T-FLEX DOCs · Архив · кооперация · MS Excel</div></div></article>
 <article id="osa" class="project" tabindex="-1" data-group="plant">
 <div class="album" data-size="1">
-<a class="zoom shot s505" href="osa-layout.jpg"><img loading="lazy" decoding="async" src="osa-layout.jpg" alt="Планировка участка сборки осевых вентиляторов ОСА в T-FLEX CAD"></a>
+<a class="zoom shot s505" href="osa-layout.jpg"><img loading="lazy" decoding="async" src="osa-layout.jpg" alt="Участок сборки ОСА. Моя часть проекта — КД на подъёмник электродвигателей и подвижную сборочную ячейку"></a>
 </div>
-<div class="summary"><div class="project-meta"><small>Веза · T-FLEX CAD</small><span>2024–2026</span></div><h3>Оснастка для сборки вентиляторов ОСА</h3><p>Участвовал в планировке участка сборки осевых вентиляторов. Для подъёмника электродвигателей и подвижной сборочной ячейки подготовил два комплекта конструкторской документации с DXF-развёртками.</p></div></article>
-<article id="docs" class="project" tabindex="-1" data-group="plant">
+<div class="summary"><div class="project-meta"><small>ООО «ВЕЗА»</small><span>2026</span></div>
+<h3>Комплекты КД для оснастки участка сборки ОСА</h3>
+<p>Для проекта планировки сборочного участка осевых вентиляторов ОСА подготовил комплекты конструкторской документации с DXF-развёртками для двух узлов оснастки — подъёмника электродвигателей и подвижной сборочной ячейки ОСА. На иллюстрации — общая 3D-сцена участка в T-FLEX CAD.</p>
+<p class="project-result">Выпущена КД для подъёмника электродвигателей и подвижной ячейки сборки ОСА</p>
+<div class="project-tags">T-FLEX CAD · КД · DXF-развёртки · Сборочная оснастка · Осевые вентиляторы ОСА</div></div></article>
+<article id="motor" class="project" tabindex="-1" data-group="plant">
+<div class="album" data-size="4">
+<a class="zoom shot s532" href="panel-before.jpg"><img loading="lazy" decoding="async" src="panel-before.jpg" alt="До доработки: зонт не стыкуется с корпусом"></a>
+<a class="zoom shot s533" href="motor-before.jpg"><img loading="lazy" decoding="async" src="motor-before.jpg" alt="До доработки: корпус не встаёт под нестандартный двигатель"></a>
+<a class="zoom shot s539" href="panel-after.jpg"><img loading="lazy" decoding="async" src="panel-after.jpg" alt="После доработки: узел собран"></a>
+<a class="zoom shot s540" href="motor-after.jpg"><img loading="lazy" decoding="async" src="motor-after.jpg" alt="После доработки: изделие в сборе"></a>
+</div>
+<div class="summary"><div class="project-meta"><small>ООО «ВЕЗА»</small><span>2026</span></div>
+<h3>Оперативные доработки конструкций под сборку</h3>
+<p>Постоянная работа по сопровождению производства: оперативное устранение нестыковок, выявленных на сборке. На примере одного изделия — корпус не собирался под нестандартный электродвигатель. Увеличил нижний сегмент панели, сохранив линии гиба. В результате изделие собрали без переделки оснастки и усложнения геометрии.</p>
+<p class="project-result">Заказ собран с минимальной доработкой под нестандартный двигатель — без переделки линий гиба</p>
+<div class="project-tags">Сопровождение производства · Доработка КД · Листовой металл · гибка · Решение по месту</div></div></article>
+<article id="krosh" class="project" tabindex="-1" data-group="fans">
+<div class="album" data-size="4">
+<a class="zoom shot s569" href="krosh-model.jpg"><img loading="lazy" decoding="async" src="krosh-model.jpg" alt="Параметрическая модель вентилятора КРОШ (T-FLEX CAD)"></a>
+<a class="zoom shot s573" href="krosh-section.jpg"><img loading="lazy" decoding="async" src="krosh-section.jpg" alt="Сечение · рабочее колесо ImprEVO в сборе"></a>
+<a class="zoom shot s577" href="krosh-variants.jpg"><img loading="lazy" decoding="async" src="krosh-variants.jpg" alt="Параметризация: типоразмеры и исполнения двигателей"></a>
+<a class="zoom shot s581" href="krosh-table.jpg"><img loading="lazy" decoding="async" src="krosh-table.jpg" alt="Таблица исполнений КРОШ · новые позиции отмечены NEW"></a>
+</div>
+<div class="summary"><div class="project-meta"><small>ООО «ВЕЗА»</small><span>2026</span></div>
+<h3>Развитие параметрической модели вентилятора КРОШ</h3>
+<p>Доработка параметрической модели вентилятора КРОШ в T-FLEX CAD. Разработал новые исполнения под электродвигатели новых типоразмеров и добавил их в таблицу параметров (отмечены NEW). Разработаны КД и 3D-модель для установки рабочих колёс ImprEVO (полимерные) в данный вентилятор. Параметрическая модель автоматически перестраивает геометрию, спецификацию и DXF-развёртки деталей под выбранное исполнение.</p>
+<p class="project-result">Расширен модельный ряд КРОШ: новые типоразмеры двигателей и колёса ImprEVO</p>
+<div class="project-tags">T-FLEX CAD · Параметрика · Вентиляторы КРОШ · Колёса ImprEVO · DXF-развёртки</div></div></article>
+<article id="laser" class="project" tabindex="-1" data-group="plant">
 <div class="album" data-size="2">
-<a class="zoom shot s453" href="docs-forming.jpg"><img loading="lazy" decoding="async" src="docs-forming.jpg" alt="Комплекты чертежей на участке гибки"></a>
-<a class="zoom shot s457" href="docs-assembly.jpg"><img loading="lazy" decoding="async" src="docs-assembly.jpg" alt="Комплекты чертежей на участке сборки"></a>
+<a class="zoom shot s609" href="unimach.jpg"><img loading="lazy" decoding="async" src="unimach.jpg" alt="Лазерный труборез Unimach LTS6000 · филиал в Карачеве"></a>
+<a class="zoom shot s613" href="laser-time.jpg"><img loading="lazy" decoding="async" src="laser-time.jpg" alt="Сравнение по детали ТЕКИ 07.1305.24.00.003: 6,87 → 1,04 мин"></a>
 </div>
-<div class="summary"><div class="project-meta"><small>Веза · Карачев</small><span>2024–2026</span></div><h3>Обновление чертежей в цехе</h3><p>Сверил комплекты конструкторской документации филиала с архивом и заменил устаревшие чертежи на участках гибки и сборки. Проводил извещения об изменениях в T-FLEX DOCs, вёл учёт выдачи комплектов в Excel и журналах.</p></div></article>
+<div class="summary"><div class="project-meta"><small>ООО «ВЕЗА» · филиал Карачев</small><span>2026</span></div>
+<h3>Запуск лазерного трубореза и подготовка заданий для раскроя</h3>
+<p>Участие в запуске и наладке лазерного трубореза Unimach LTS6000: отработка приёма моделей в резку, адаптация конструкций под специфику станка. В дальнейшем — постоянная подготовка 3D-моделей, чертежей и DXF-развёрток для раскроя труб, уголков и швеллеров (детали серии ТЕКИ). Перевод операций с фрезерной мехобработки на лазерный рез сократил машинное время по детали в несколько раз.</p>
+<p class="project-result">Машинное время по детали ТЕКИ снижено с 6,87 до 1,04 мин (≈ в 6,6 раза)</p>
+<div class="project-tags">Лазерный труборез · DXF-развёртки · 3D-модели · Раскрой профиля · Запуск оборудования</div></div></article>
+<article id="kros" class="project" tabindex="-1" data-group="fans">
+<div class="album" data-size="3">
+<a class="zoom shot s641" href="a/hh_fan.jpg"><img loading="lazy" decoding="async" src="a/hh_fan.jpg" alt="Вентилятор УКРОС — конструктив"></a>
+<a class="zoom shot s645" href="kros-base.jpg"><img loading="lazy" decoding="async" src="kros-base.jpg" alt="Вентилятор КРОС — до и после модернизации"></a>
+<a class="zoom shot s649" href="ukros-calculation.jpg"><img loading="lazy" decoding="async" src="ukros-calculation.jpg" alt="Расчёт кармана УКРОС"></a>
+</div>
+<div class="summary"><div class="project-meta"><small>ООО «ВЕЗА»</small><span>2024–2026</span></div>
+<h3>Оптимизация конструкции вентиляторов КРОС и УКРОС</h3>
+<p>Разработка конструктивного изменения серии крышных вентиляторов КРОС и УКРОС. Удалены приварные виброизоляторы и опоры — сокращение сварочных операций, разгрузка лазерных станков и сварочных аппаратов. Унификация деталей ДУ и не-ДУ исполнений снизила время обработки заказов. Новые основания совместимы с обоими исполнениями.</p>
+<p>Расчёт механизма включает определение центра масс крышки и геометрии плеч сил относительно оси вращения. На основе этих данных рассчитывается разность моментов силы тяжести и упругости, определяющая необходимое натяжение пружин растяжения. Конструкция обеспечивает открытие и фиксацию кармана под действием давления рабочего тела вентилятора, а также его автоматический возврат в исходное закрытое положение силами упругости при отключении воздушного потока.</p>
+<a class="related" href="#springs">Расчёт пружин УКРОС ↑</a>
+<p class="project-result">Снижение трудоёмкости сборки, уменьшение количества сварочных операций, ускорение обработки заказов</p>
+<div class="project-tags">КОМПАС-3D · Металлоконструкции · Вентиляционное оборудование · Технологичность · Унификация · Расчёт пружин</div></div></article>
 <article id="odorizer" class="project" tabindex="-1" data-group="steel">
 <div class="album" data-size="2">
-<a class="zoom shot s688" href="odorizer.png"><img loading="lazy" decoding="async" src="odorizer.png" alt="Шкаф одоризации ГЭК.449.20.000 в сборе"></a>
-<a class="zoom shot s692" href="odorizer-section.jpg"><img loading="lazy" decoding="async" src="odorizer-section.jpg" alt="Шкаф одоризации в разрезе. Каркас и панели"></a>
+<a class="zoom shot s688" href="odorizer.png"><img loading="lazy" decoding="async" src="odorizer.png" alt="3D-модель сборки"></a>
+<a class="zoom shot s692" href="odorizer-section.jpg"><img loading="lazy" decoding="async" src="odorizer-section.jpg" alt="Сечение модели · внутренняя компоновка"></a>
 </div>
-<div class="summary"><div class="project-meta"><small>ГазЭнергоКомплект</small><span>Апрель — июль 2024</span></div><h3>Шкаф одоризации газа</h3><p>Разработал в КОМПАС-3D каркас, стеновые панели, дверь и вентиляционный блок шкафа ГЭК.449.20.000. Передал в производство комплект чертежей КМД и спецификации по ЕСКД.</p></div></article>
+<div class="summary"><div class="project-meta"><small>ООО «ГазЭнергоКомплект»</small><span>2024</span></div>
+<h3>Шкаф одоризации газа</h3>
+<p>Разработал полный комплект КД для блочно-модульного шкафа одоризации природного газа. 3D-модель в КОМПАС-3D: каркас, стеновые панели, установка двери, вентиляционный блок, отливы, угловые нащельники. Разработаны чертежи КМД, спецификации по ЕСКД.</p>
+<p class="project-result">Передано в производство с полным пакетом КД</p>
+<div class="project-tags">КОМПАС-3D · КМД / ЕСКД · Нефтегаз · Блочно-модульное</div></div></article>
 <article id="rack" class="project" tabindex="-1" data-group="steel">
 <div class="album" data-size="1">
-<a class="zoom shot s717" href="cylinder-rack.png"><img loading="lazy" decoding="async" src="cylinder-rack.png" alt="Модель стеллажа ГЭК.399.50.000 для газовых баллонов"></a>
+<a class="zoom shot s717" href="cylinder-rack.png"><img loading="lazy" decoding="async" src="cylinder-rack.png" alt="Стеллаж газовых баллонов"></a>
 </div>
-<div class="summary"><div class="project-meta"><small>ГазЭнергоКомплект</small><span>Апрель — июль 2024</span></div><h3>Стеллаж для газовых баллонов</h3><p>Рассчитал нагрузки и подобрал сечения стального каркаса для многоуровневого стеллажа ГЭК.399.50.000. В КОМПАС-3D смоделировал каркас, настил, двери и крепления баллонов. Выпустил сборочные чертежи и спецификации.</p></div></article>
-</div><div class="show-projects"><button type="button" data-show-all aria-controls="project-list" hidden>Показать все 11 проектов ↑</button></div>
+<div class="summary"><div class="project-meta"><small>ООО «ГазЭнергоКомплект»</small><span>2024</span></div>
+<h3>Стеллаж газовых баллонов</h3>
+<p>Разработал 3D-модель и КД для многоуровневого стеллажа хранения газовых баллонов. Стальной каркас из швеллеров и балок, профилированный настил, двери с петлями, трубы крепления баллонов. Рассчитал нагрузки и подобрал сечения.</p>
+<p class="project-result">Выпущена сборочная документация и спецификации</p>
+<div class="project-tags">КОМПАС-3D · КМ / КМД · Расчёт нагрузок · Промышленное хранение</div></div></article>
+<article id="training" class="project" tabindex="-1" data-group="education">
+<div class="album" data-size="2">
+<a class="zoom shot s740" href="training-model.jpg"><img loading="lazy" decoding="async" src="training-model.jpg" alt="Учебно-демонстрационный макет · МВОКУ"></a>
+<a class="zoom shot s741" href="training-session.jpg"><img loading="lazy" decoding="async" src="training-session.jpg" alt="Макет на учебном занятии · МВОКУ"></a>
+</div>
+<div class="summary"><div class="project-meta"><small>МВОКУ</small><span>2022–2023</span></div>
+<h3>Учебно-демонстрационные тренажёры бронетехники</h3>
+<p>Разработка, изготовление и внедрение четырёх технических устройств для учебного процесса. Рационализаторские удостоверения № 731, 767, 771 и 785.</p>
+<details class="record"><summary>Рационализаторские предложения</summary><ul><li>№ 731 · Визуализация порядка подготовки СУО БТР-82А</li><li>№ 767 · Устройство демонстрации установки пулемёта ПКТ БМП-2</li><li>№ 771 · Устройство демонстрации установки и выверки ПКТ БТР-82А</li><li>№ 785 · «Дуэльное дерево» — учебный тренажёр</li></ul></details>
+<p class="project-result">Внедрено в учебный процесс МВОКУ с 2022 г.</p>
+<div class="project-tags">Техническое проектирование · Учебное оборудование · Удостоверения РП</div></div></article>
+</div>
 <div class="project-return"><a href="#work">К началу проектов ↑</a><a href="#research">К расчётам CFD / DEM ↑</a></div></section>
 </main>
 <footer id="contact"><small role="heading" aria-level="2">Контакты</small><div class="links"><a class="primary" href="mailto:evgeny.alex74@gmail.com">evgeny.alex74@gmail.com ↗</a><a href="https://t.me/Evgeny745" target="_blank" rel="noopener">Telegram · @Evgeny745 ↗</a><a href="tel:+79003716664">+7 900 371-66-64</a><a href="https://bryansk.hh.ru/resume/ec2dc090ff11835a060039ed1f685138586579">Резюме на hh.ru ↗</a></div><a class="top" href="#">Наверх ↑</a></footer>

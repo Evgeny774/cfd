@@ -1,31 +1,4 @@
 (() => {
-  const filters = document.querySelector('.project-filters')
-  const projects = [...document.querySelectorAll('.project')]
-  function select(type) {
-    for (const button of filters.children) button.setAttribute('aria-pressed', button.dataset.filter === type)
-    for (const item of projects) item.hidden = type !== 'all' && item.dataset.group !== type
-  }
-  function showTarget(hash) {
-    const target = document.getElementById(hash.slice(1))
-    if (target?.matches('.project[hidden]')) {
-      select('all')
-      if (hash === location.hash) target.scrollIntoView()
-    }
-  }
-  select('all')
-  filters.hidden = false
-  showTarget(location.hash)
-  window.addEventListener('hashchange', () => showTarget(location.hash))
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
-    link.addEventListener('click', () => {
-      if (link.hash === '#work') select(link.hasAttribute('data-fans') ? 'fans' : 'all')
-      else showTarget(link.hash)
-    })
-  })
-  filters.onclick = event => {
-    const button = event.target.closest('[data-filter]')
-    if (button) select(button.dataset.filter)
-  }
   const dialog = document.querySelector('dialog')
   const nav = dialog.querySelector('.album-nav')
   const stage = dialog.querySelector('.stage')

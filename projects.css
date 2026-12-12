@@ -1,7 +1,4 @@
-.project-filters:not([hidden]),.project-return{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
-.project-filters button span{color:#9fb0b7;font-weight:400;margin-left:4px}
-.project-filters [aria-pressed=true]{border-color:var(--cu);color:var(--cu);background:#2c211c}
-.project-filters [aria-pressed=true] span{color:inherit}
+.project-return{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
 .project-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:30px 0}
 .project{background:#161a1d;border:1px solid var(--line);border-radius:12px;min-width:0}
 .summary{padding:21px 25px 24px}
@@ -31,8 +28,8 @@
 .album-nav:not([hidden]){display:flex;justify-content:center;align-items:center;gap:18px;margin-top:8px;font-size:15px;font-variant-numeric:tabular-nums}
 .album-nav button{font-size:21px;padding:6px 20px}
 dialog:has(.album-nav:not([hidden])) .stage{height:clamp(130px,calc(91dvh - 188px),72dvh)}
-@media(max-width:930px){.project-list{gap:16px}.summary{padding:18px}.project-filters{gap:7px}.project-filters button{padding:10px 12px;font-size:14px}}
-@media(max-width:760px){.project-list{grid-template-columns:minmax(0,1fr);gap:22px}.album{aspect-ratio:1.73}.project-filters:not([hidden]){gap:7px;margin:18px 0}.project-filters button{font-size:13px;padding:10px}.album[data-size="4"]{grid-template-columns:minmax(0,1fr) 29%}.project-return{font-size:14px}.caption{gap:8px}}
+@media(max-width:930px){.project-list{gap:16px}.summary{padding:18px}}
+@media(max-width:760px){.project-list{grid-template-columns:minmax(0,1fr);gap:22px}.album{aspect-ratio:1.73}.album[data-size="4"]{grid-template-columns:minmax(0,1fr) 29%}.project-return{font-size:14px}.caption{gap:8px}}
 @media(max-height:540px){dialog:has(.album-nav:not([hidden])) .stage{height:calc(94dvh - 150px);margin:4px 0}.album-nav:not([hidden]){margin-top:4px}.album-nav button{padding:1px 20px}.tools button{padding:6px 9px}}
 
 .project{scroll-margin-top:22px}
@@ -87,11 +84,9 @@ dialog:has(.album-nav:not([hidden])) .stage{height:clamp(130px,calc(91dvh - 188p
 #training .album{grid-template-columns:1fr 1fr;background:#fff}
 .summary p+p{margin-top:14px}
 .summary .project-result{color:var(--aqua);margin-top:18px;border-top:1px solid var(--line);padding-top:13px}
-.project-tags{color:#a8bdc4;font-size:14px;margin-top:11px;line-height:1.55}
 .related,.record{display:block;margin-top:12px;font-size:15px}
 .record summary{cursor:pointer;color:var(--cu)}
 .record ul{padding-left:20px;color:#c2cdd3}
 #work .project-meta small{letter-spacing:.06em;line-height:1.45}
 #work .summary{overflow-wrap:anywhere}
 #work .album a{min-width:0}
-#work .project[hidden]{display:none}

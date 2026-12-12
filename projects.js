@@ -11,13 +11,28 @@
     }
     showAll.hidden = type !== 'featured'
   }
+  // Resolve links to projects even when the current filter hides their cards.
+  function showTarget(hash) {
+    const target = document.getElementById(hash.slice(1))
+    if (target?.matches('.project[hidden]')) {
+      select('all')
+      if (hash === location.hash) target.scrollIntoView()
+    }
+  }
   select('featured')
   filters.hidden = false
+  showTarget(location.hash)
+  window.addEventListener('hashchange', () => showTarget(location.hash))
+  document.querySelectorAll('.career a').forEach(link => {
+    link.addEventListener('click', () => showTarget(link.hash))
+  })
+  document.querySelectorAll('[data-featured-link]').forEach(link => {
+    link.addEventListener('click', () => select('featured'))
+  })
   showAll.onclick = () => {
-    const firstExtra = projects.find(item => item.hidden)
     select('all')
-    firstExtra.querySelector('a').focus({preventScroll: true})
-    firstExtra.scrollIntoView({block: 'start'})
+    filters.querySelector('[data-filter=all]').focus({preventScroll:true})
+    filters.scrollIntoView({block:'start'})
   }
   filters.onclick = event => {
     const button = event.target.closest('[data-filter]')
